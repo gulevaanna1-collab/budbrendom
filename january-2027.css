@@ -23,3 +23,13 @@ body{font-weight:400;background:#fff;color:#152b45}h1,h2,h3{font-weight:500;lett
 @media(max-width:360px){.hero-title{font-size:40px}.case-card{grid-template-columns:1fr}.case-photo{width:115px;height:150px}.case-photo img{height:150px}.edition-line{font-size:10px}}
 
 @media(max-width:600px){.edition-line{display:none}.hero-eyebrow{margin-bottom:10px}.hero-program{margin-bottom:26px}}
+
+/* Alternating programme spread: a checkerboard on desktop, alternating weeks on mobile. */
+.program-grid .prog-card{background:#fff;padding:30px 28px;border-top:1px solid #b8c7d3}
+.program-grid .prog-card:nth-child(4n+2),.program-grid .prog-card:nth-child(4n+3){background:#edf4f9}
+.program-grid .prog-card-book{background:#fff;padding:30px 28px}
+.cohort-calendar .cohort-week{background:#fff;padding:26px}
+.cohort-calendar .cohort-week:nth-child(4n+2),.cohort-calendar .cohort-week:nth-child(4n+3){background:#e2edf5}
+@media(max-width:900px){.program-grid .prog-card:nth-child(n){background:#fff}.program-grid .prog-card:nth-child(even){background:#edf4f9}}
+@media(max-width:680px){.cohort-calendar .cohort-week:nth-child(n){background:#fff}.cohort-calendar .cohort-week:nth-child(even){background:#e2edf5}.program-grid .prog-card{padding:26px 22px}}
+.program-grid .prog-card-book:nth-child(n),.cohort-calendar .cohort-week:last-child:nth-child(n){background:#fff}
