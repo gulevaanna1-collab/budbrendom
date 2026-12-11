@@ -47,3 +47,14 @@ nav{background:#101f33;border-bottom:1px solid #53677d;backdrop-filter:none}.nav
 .blog-card-img img{object-position:50% 0%}
 
 .case-card.case-featured{grid-column:1/-1;grid-template-columns:280px minmax(0,1fr);gap:42px;padding-top:32px}.case-card.case-featured .case-photo{width:280px;height:340px}.case-card.case-featured .case-photo img{width:100%;height:100%;object-position:50% 12%}.case-featured .case-name{font-size:35px}.case-featured .case-headline{font-size:27px}.case-start,.case-today{font-size:16px;line-height:1.75;color:#506176;margin:16px 0}.case-results-label{font-size:15px;font-weight:600;margin:18px 0 12px}.case-today{border-top:1px solid #d5dfe6;padding-top:18px;color:#653147}.case-featured .case-list li{font-size:16px}@media(max-width:900px){.case-card.case-featured{grid-template-columns:190px minmax(0,1fr);gap:28px}.case-card.case-featured .case-photo{width:190px;height:245px}}@media(max-width:600px){.case-card.case-featured{grid-template-columns:1fr;gap:24px}.case-card.case-featured .case-photo{width:100%;height:auto;aspect-ratio:4/3}.case-featured .case-name{font-size:32px}.case-featured .case-headline{font-size:24px}}
+
+/* Subtle platinum shimmer: transform-only, with reduced-motion support. */
+@keyframes platinumSweep{0%,74%{transform:translateX(-190%) skewX(-20deg);opacity:0}77%{opacity:.55}95%,100%{transform:translateX(420%) skewX(-20deg);opacity:0}}
+.btn-gold,.btn-gold-outline,.nav-cta,.form-submit,.cta a.btn{position:relative;overflow:hidden;isolation:isolate;transition:background-color .2s ease,box-shadow .2s ease}
+.btn-gold::after,.btn-gold-outline::after,.nav-cta::after,.form-submit::after,.cta a.btn::after{content:'';display:block;position:absolute;top:-20%;left:0;width:38%;height:140%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.42),transparent);pointer-events:none;animation:platinumSweep 8s ease-in-out infinite;transform:translateX(-190%) skewX(-20deg);opacity:0}
+.hero-actions .btn-gold::after,.nav-cta::after{background:linear-gradient(90deg,transparent,rgba(255,255,255,.7),transparent)}
+.btn-gold-outline::after{background:linear-gradient(90deg,transparent,rgba(146,180,207,.24),transparent)}
+.hero-actions .btn-gold-outline::after{background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent)}
+.btn-gold:hover,.btn-gold-outline:hover,.nav-cta:hover,.form-submit:hover,.cta a.btn:hover{box-shadow:0 3px 14px rgba(37,71,100,.12)}
+.form-submit:disabled::after{display:none}
+@media(prefers-reduced-motion:reduce){.btn-gold::after,.btn-gold-outline::after,.nav-cta::after,.form-submit::after,.cta a.btn::after{animation:none;display:none}}
