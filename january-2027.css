@@ -58,3 +58,9 @@ nav{background:#101f33;border-bottom:1px solid #53677d;backdrop-filter:none}.nav
 .btn-gold:hover,.btn-gold-outline:hover,.nav-cta:hover,.form-submit:hover,.cta a.btn:hover{box-shadow:0 3px 14px rgba(37,71,100,.12)}
 .form-submit:disabled::after{display:none}
 @media(prefers-reduced-motion:reduce){.btn-gold::after,.btn-gold-outline::after,.nav-cta::after,.form-submit::after,.cta a.btn::after{animation:none;display:none}}
+/* Keep the application form inside narrow viewports. */
+.cta-inner>*{min-width:0}.form-card,.form-row,.form-two{min-width:0}.form-consent label{display:block;position:relative;padding-left:27px;overflow-wrap:anywhere}.form-consent input[type=checkbox]{position:absolute;left:0;top:2px;margin:0}.form-row input,.form-row textarea,.form-row select{min-width:0;max-width:100%}.tariff-tag span,.pain-tag span{max-width:100%;overflow-wrap:anywhere}.tariff-tag,.pain-tag{max-width:100%}
+@media(max-width:900px){.cta-inner,.form-two{grid-template-columns:minmax(0,1fr)}}
+
+.program-grid>*{min-width:0;overflow-wrap:anywhere}
+@media(max-width:900px){.program-grid{grid-template-columns:minmax(0,1fr)}}
