@@ -79,21 +79,51 @@
       "name": "Стандарт",
       "price": "49900",
       "priceCurrency": "RUB",
-      "url": "https://budbrendom.ru/#form"
+      "url": "https://budbrendom.ru/#form",
+      "priceValidUntil": "2026-12-31",
+      "availabilityEnds": "2026-12-31T23:59:59+03:00"
+    },
+    {
+      "@type": "Offer",
+      "name": "Стандарт",
+      "price": "59900",
+      "priceCurrency": "RUB",
+      "url": "https://budbrendom.ru/#form",
+      "validFrom": "2027-01-01T00:00:00+03:00"
     },
     {
       "@type": "Offer",
       "name": "Бизнес",
       "price": "69900",
       "priceCurrency": "RUB",
-      "url": "https://budbrendom.ru/#form"
+      "url": "https://budbrendom.ru/#form",
+      "priceValidUntil": "2026-12-31",
+      "availabilityEnds": "2026-12-31T23:59:59+03:00"
+    },
+    {
+      "@type": "Offer",
+      "name": "Бизнес",
+      "price": "89900",
+      "priceCurrency": "RUB",
+      "url": "https://budbrendom.ru/#form",
+      "validFrom": "2027-01-01T00:00:00+03:00"
     },
     {
       "@type": "Offer",
       "name": "ВИП",
       "price": "99900",
       "priceCurrency": "RUB",
-      "url": "https://budbrendom.ru/#form"
+      "url": "https://budbrendom.ru/#form",
+      "priceValidUntil": "2026-12-31",
+      "availabilityEnds": "2026-12-31T23:59:59+03:00"
+    },
+    {
+      "@type": "Offer",
+      "name": "ВИП",
+      "price": "149900",
+      "priceCurrency": "RUB",
+      "url": "https://budbrendom.ru/#form",
+      "validFrom": "2027-01-01T00:00:00+03:00"
     }
   ],
   "hasCourseInstance": {
@@ -503,7 +533,7 @@ nav .payment-trigger{border:0}
 
 .cohort-tree{position:absolute;top:-30px;right:138px;width:74px;height:104px;pointer-events:none}.cohort-start .eyebrow{padding-right:210px}@media(max-width:680px){.cohort-tree{top:-20px;right:117px;width:53px;height:74px}.cohort-start .eyebrow{padding-right:170px;min-height:68px;max-width:100%;letter-spacing:1px}}@media(max-width:380px){.cohort-start .eyebrow{padding-right:145px}.cohort-tree{right:102px;width:43px;height:66px}}
 </style>
-<link rel="stylesheet" href="january-2027.css?v=20261212-final">
+<link rel="stylesheet" href="january-2027.css?v=20261212-prices">
 </head>
 <body>
 
@@ -894,10 +924,11 @@ nav .payment-trigger{border:0}
       <div class="eyebrow" style="justify-content:center">Тарифы</div>
       <h2>Выбери свой темп интенсива МЕДИЙНОСТЬ &amp; ДЕНЬГИ</h2>
     </div>
+    <p style="text-align:center;margin:24px auto;max-width:760px">До 31 декабря 2026 года включительно действуют текущие цены. С 1 января 2027 года стоимость участия повышается.</p>
     <div class="pricing-grid">
       <div class="price-card reveal">
         <div class="price-name">Стандарт</div>
-        <div class="price-amount">49 900 ₽</div>
+        <div class="price-amount"><span data-current-price="49900" data-january-price="59900">49 900 ₽</span></div><p class="price-date-note">До 31 декабря 2026 года включительно.<br>С 1 января 2027 — 59 900 ₽.</p>
         <ul class="price-list">
           <li>7 недель обучения</li>
           <li>Все модули и уроки</li>
@@ -912,7 +943,7 @@ nav .payment-trigger{border:0}
       <div class="price-card featured reveal">
         <div class="price-badge">Популярный</div>
         <div class="price-name">Бизнес</div>
-        <div class="price-amount gold-grad">69 900 ₽</div>
+        <div class="price-amount gold-grad"><span data-current-price="69900" data-january-price="89900">69 900 ₽</span></div><p class="price-date-note">До 31 декабря 2026 года включительно.<br>С 1 января 2027 — 89 900 ₽.</p>
         <ul class="price-list">
           <li>Всё, что в тарифе «Стандарт»</li>
           <li>Доступ к материалам — навсегда</li>
@@ -925,7 +956,7 @@ nav .payment-trigger{border:0}
       </div>
       <div class="price-card reveal">
         <div class="price-name">ВИП</div>
-        <div class="price-amount">99 900 ₽</div>
+        <div class="price-amount"><span data-current-price="99900" data-january-price="149900">99 900 ₽</span></div><p class="price-date-note">До 31 декабря 2026 года включительно.<br>С 1 января 2027 — 149 900 ₽.</p>
         <ul class="price-list">
           <li>Статья-интервью в онлайн-бизнес-журнале «ИндексМедиа»</li>
           <li>Всё, что в тарифе «Бизнес»</li>
@@ -1179,13 +1210,13 @@ revealEls.forEach(function(el){io.observe(el);});
   <h2 id="payment-title">Оплата программы «Медийность и деньги»</h2>
   <p>Ты можешь оплатить выбранный тариф полностью или забронировать место, внеся предоплату <b>5 000 ₽</b>.</p><div class="payment-gift"><strong>Подарок за предоплату 5 000 ₽</strong><p>Персональный экспресс-разбор личного бренда от Анны Ники — до старта программы.</p></div>
   <ul class="payment-prices">
-    <li><b>Стандарт — 49 900 ₽</b></li>
-    <li><b>Бизнес — 69 900 ₽</b></li>
-    <li><b>ВИП — 99 900 ₽</b></li>
+    <li><b>Стандарт — <span data-current-price="49900" data-january-price="59900">49 900 ₽</span></b><br><small>До 31 декабря 2026; с 1 января 2027 — 59 900 ₽</small></li>
+    <li><b>Бизнес — <span data-current-price="69900" data-january-price="89900">69 900 ₽</span></b><br><small>До 31 декабря 2026; с 1 января 2027 — 89 900 ₽</small></li>
+    <li><b>ВИП — <span data-current-price="99900" data-january-price="149900">99 900 ₽</span></b><br><small>До 31 декабря 2026; с 1 января 2027 — 149 900 ₽</small></li>
     <li>Предоплата за любой тариф — <b>5 000 ₽</b></li>
   </ul>
   <label for="paymentTariff">Твой тариф</label>
-  <select id="paymentTariff"><option value="49900">Стандарт — 49 900 ₽</option><option value="69900">Бизнес — 69 900 ₽</option><option value="99900">ВИП — 99 900 ₽</option></select>
+  <select id="paymentTariff"><option value="49900" data-january-price="59900" data-tariff-name="Стандарт">Стандарт — 49 900 ₽</option><option value="69900" data-january-price="89900" data-tariff-name="Бизнес">Бизнес — 69 900 ₽</option><option value="99900" data-january-price="149900" data-tariff-name="ВИП">ВИП — 99 900 ₽</option></select>
   <fieldset class="payment-options"><legend>Как ты хочешь оплатить?</legend>
     <label><input type="radio" name="paymentMode" value="full" checked>Оплатить тариф полностью</label>
     <label><input type="radio" name="paymentMode" value="deposit">Внести предоплату 5 000 ₽</label>
@@ -1217,7 +1248,7 @@ revealEls.forEach(function(el){io.observe(el);});
   document.querySelectorAll('.payment-trigger').forEach(function(button){
     button.addEventListener('click',function(){
       opener=button;
-      var prices={'Стандарт':'49900','Бизнес':'69900','ВИП':'99900'};
+      var prices={'Стандарт':String(new Date()>=new Date('2027-01-01T00:00:00+03:00')?59900:49900),'Бизнес':String(new Date()>=new Date('2027-01-01T00:00:00+03:00')?89900:69900),'ВИП':String(new Date()>=new Date('2027-01-01T00:00:00+03:00')?149900:99900)};
       if(prices[button.dataset.paymentTariff])tariff.value=prices[button.dataset.paymentTariff];
       dialog.querySelector('input[value="'+(button.dataset.paymentMode==='deposit'?'deposit':'full')+'"]').checked=true;
       refreshPayment();dialog.showModal();
@@ -1230,5 +1261,16 @@ revealEls.forEach(function(el){io.observe(el);});
 })();
 </script>
 
+<script>
+(function(){
+ if(new Date()<new Date('2027-01-01T00:00:00+03:00'))return;
+ function rub(n){return Number(n).toLocaleString('ru-RU')+' ₽';}
+ document.querySelectorAll('[data-current-price]').forEach(function(e){e.textContent=rub(e.dataset.januaryPrice);});
+ document.querySelectorAll('#paymentTariff option').forEach(function(e){e.value=e.dataset.januaryPrice;e.textContent=e.dataset.tariffName+' — '+rub(e.value);});
+ var prices={'Стандарт':59900,'Бизнес':89900,'ВИП':149900};
+ document.querySelectorAll('input[name="tariff"]').forEach(function(e){var name=e.value.split(' (')[0];if(prices[name]){e.value=name+' ('+rub(prices[name])+')';e.nextElementSibling.textContent=e.value;}});
+ document.querySelectorAll('.price-date-note').forEach(function(e){e.textContent='Стоимость с 1 января 2027 года';});
+})();
+</script>
 </body>
 </html>
