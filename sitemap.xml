@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://budbrendom.ru/</loc>
-    <lastmod>2026-08-24</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://budbrendom.ru/blog/</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -48,4 +48,4 @@
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
-</urlset>
+<url><loc>https://budbrendom.ru/pochemu-blog-eksperta-ne-privodit-klientov.html</loc><lastmod>2026-12-13</lastmod></url><url><loc>https://budbrendom.ru/voronka-prodazh-dlya-eksperta.html</loc><lastmod>2026-12-13</lastmod></url><url><loc>https://budbrendom.ru/lineyka-produktov-eksperta.html</loc><lastmod>2026-12-13</lastmod></url></urlset>
