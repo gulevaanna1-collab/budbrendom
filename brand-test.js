@@ -50,13 +50,14 @@
     const payload = {
       _subject: 'Результат теста — Будь брендом',
       _honey: form.get('website'),
-      name: form.get('name').trim(), email: form.get('email').trim(), telegram: form.get('telegram').trim(),
+      name: form.get('name').trim(), surname: form.get('surname').trim(),
+      phone: form.get('phone').trim(), email: form.get('email').trim(),
       'Номер прохождения': requestId,
       'Дата прохождения': new Date().toLocaleString('ru-RU', {timeZone:'Europe/Moscow'}) + ' (Москва)',
       'Результат теста': priorities.map(n => data.results[n].title).join('; '),
       'Баллы по направлениям': scores.map((score,n) => data.results[n].title + ': ' + score + ' из 8').join('\n'),
       'Источник перехода': Object.entries(source).map(([k,v])=>k+': '+v).join('\n') || 'Не указан',
-      'Согласие на обработку данных': 'Дано отдельной галочкой; версия 2026-12-13-v1; https://budbrendom.ru/test-consent.html',
+      'Согласие на обработку данных': 'Дано отдельной галочкой; версия 2026-12-13-v2; https://budbrendom.ru/test-consent.html',
       'Версия теста': data.version,
       'Рекламная подписка': 'Не оформлялась'
     };
@@ -94,7 +95,7 @@
     try {
       const r = await fetch('brand-test-data.json'); if (!r.ok) throw new Error(); data = await r.json();
       if (!config.endpoint) { $('availability').textContent = 'Регистрация временно недоступна. Попробуй позже.'; return; }
-      $('availability').textContent = 'Результат откроется после отправки формы: имя и email обязательны, Telegram — по желанию.'; $('start').disabled = false;
+      $('availability').textContent = 'Результат откроется после отправки формы: имя, фамилия, телефон и почта обязательны.'; $('start').disabled = false;
     } catch { $('availability').textContent = 'Регистрация временно недоступна. Личные данные не отправлялись. Попробуй зайти позже.'; }
   })();
 })();
